@@ -88,6 +88,26 @@ body.dark-mode header {
   color: #eee;
 }
 
+s {
+  color: #898989;
+}
+
+.strike {
+  position: relative;
+  color: #898989;
+}
+
+.strike::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 2px;
+  background: rgb(230, 135, 182);
+  transform: translateY(-50%);
+}
+
 h1 {
     text-shadow: #585858 1px 0px, #585858 -1px 0px, #585858 0px 1px, #585858 0px -1px, #f499d3 5px 5px 5px;
     color: #fff;
@@ -296,6 +316,18 @@ dt {
 dd {
     text-align: justify;
     margin-bottom: 1em;
+}
+
+.game-info {
+    position: relative;
+    flex: 1;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+}
+
+.game-info-flex {
+  width: 100%;
 }
 
 .list-table {
@@ -980,6 +1012,11 @@ table {
     display: flex;
     flex-direction: column;
   }
+
+  .game-info {
+    display: flex;
+    flex-direction: column;
+}
 
     section {
     width: 100%;
