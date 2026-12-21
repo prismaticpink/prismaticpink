@@ -373,7 +373,7 @@ p {
 }
 
 ul {
-    list-style-image: url('/uploads/2024/10/icon-gif.gif');
+    list-style-image: url('http://blog.prismatic.pink/wp-content/uploads/2024/10/icon-gif.gif');
     padding: 0px 0px 0px 20px;
     text-align: justify;
 }
@@ -456,7 +456,7 @@ body.dark-mode aside li:hover {
     width: 100%;
     text-align: center;
     text-transform: lowercase;
-    background: url('/uploads/2024/11/bg-rainbow.gif');
+    background: url('http://blog.prismatic.pink/wp-content/uploads/2024/11/bg-rainbow.gif');
     background-color: #b0e6ac;
     color: #585858;
     margin: 0;
@@ -614,6 +614,32 @@ body.dark-mode .home-boxes {
 }
 
 .home-scrollbar {
+    overflow-y: scroll;
+    scrollbar-color: #f255fa #e6e6e670;
+    scrollbar-width: thin;
+    height: 100%;
+    box-sizing: border-box;
+    font-size: 14px;
+    letter-spacing: 1px;
+    font-family: 'Georgia';
+    color: #585858;
+    padding: 10px;
+}
+
+.update-log {
+    overflow-y: scroll;
+    scrollbar-color: #f255fa #e6e6e670;
+    scrollbar-width: thin;
+    height: 100%;
+    box-sizing: border-box;
+    font-size: 14px;
+    letter-spacing: 1px;
+    font-family: 'Georgia';
+    color: #585858;
+    padding: 10px;
+}
+
+.stamp-society {
     overflow-y: scroll;
     scrollbar-color: #f255fa #e6e6e670;
     scrollbar-width: thin;
