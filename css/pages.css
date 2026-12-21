@@ -311,7 +311,7 @@ body.dark-mode img {
 }
 
 ul {
-    list-style-image: url('http://blog.prismatic.pink/wp-content/uploads/2024/10/icon-gif.gif');
+    list-style-image: url('/uploads/2024/10/icon-gif.gif');
     padding: 0px 0px 0px 20px;
     text-align: justify;
 }
@@ -549,7 +549,7 @@ body.dark-mode aside li:hover {
     width: 100%;
     text-align: center;
     text-transform: lowercase;
-    background: url('http://blog.prismatic.pink/wp-content/uploads/2024/11/bg-rainbow.gif');
+    background: url('/uploads/2024/11/bg-rainbow.gif');
     background-color: #b0e6ac;
     color: #585858;
     margin: 0;

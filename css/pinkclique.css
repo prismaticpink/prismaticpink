@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Sacramento&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
 
 body {
-    background-image: linear-gradient(rgba(244, 159, 218, 0.575), rgba(60, 149, 119, 0)), url('http://blog.prismatic.pink/wp-content/uploads/2026/01/pink-background.jpg');
+    background-image: linear-gradient(rgba(244, 159, 218, 0.575), rgba(60, 149, 119, 0)), url('/uploads/2026/01/pink-background.jpg');
     background-attachment: fixed;
     background-repeat: no-repeat;
     background-size: cover;
@@ -35,7 +35,7 @@ h1 {
     margin: 0;
     padding: 0;
     text-decoration: none;
-    background-image: linear-gradient(rgba(255, 110, 212, 0.362), rgba(255, 255, 255, 0.382)), url('http://blog.prismatic.pink/wp-content/uploads/2026/01/tile-background-hearts.gif');
+    background-image: linear-gradient(rgba(255, 110, 212, 0.362), rgba(255, 255, 255, 0.382)), url('/uploads/2026/01/tile-background-hearts.gif');
     text-align: center;
     width: inherit;
 }
