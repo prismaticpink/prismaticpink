@@ -3,6 +3,8 @@ console.log("description.js loaded");
 document.querySelectorAll(".item").forEach(item => {
     const description = item.querySelector(".description");
 
+    if (!description) return;
+
     item.addEventListener("mouseenter", () => {
         description.style.opacity = "1";
     });
@@ -17,10 +19,10 @@ document.querySelectorAll(".item").forEach(item => {
     });
 });
 
-console.log("description.js loaded");
-
 document.querySelectorAll(".item").forEach(item => {
     const description = item.querySelector(".description-buttons");
+
+    if (!description) return;
 
     item.addEventListener("mouseenter", () => {
         description.style.opacity = "1";
